@@ -1,0 +1,20 @@
+{
+  "name": "chart-witness",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Trace saved Office chart discrepancies to pinned, offline decision cards",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "verify": "node proof.mjs",
+    "build": "node proof.mjs --build"
+  },
+  "dependencies": {
+    "@knolo/core": "6.2.4",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/box": "0.1.2"
+  }
+}

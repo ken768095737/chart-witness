@@ -1,0 +1,7 @@
+{
+  "file": "chart-witness.v5",
+  "sha256": "5bb0f4628e3179d70827bc5d610538bfc3c95f73c336084fe480bee68185c1dc",
+  "stateRoot": "sha256-ccc2000c28f75a07cbc20213d2705bae5d9ad42547828380d8b5142314a913ef",
+  "playbookSha256": "ee84a67b3545ced191533644eadf1b087a70ac1a55ecee1e7423447b45e2b8e9",
+  "license": "Apache-2.0"
+}
